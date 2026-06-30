@@ -3,7 +3,6 @@
 #define MINIMUM 80 /* Minimum size to be printed */
 
 int getLine(char line[], int maxLine);
-void copy(char to[], char from[]);
 
 /* Print longest input line */
 int main(){
@@ -12,7 +11,7 @@ int main(){
 
   while ((len = getLine(line, MAXLINE)) > 0) { //while still having a line to receive
     if(len > MINIMUM)
-      printf("%s\n", line);
+      printf("%s", line);
   }
   return 0;
 }
@@ -37,13 +36,7 @@ int getLine(char s[], int lim){
 
   //remember always the sring terminator at the end
   s[i] = '\0';
-  return i;
+  return len;
 }
 
-/* copy: copy 'from' into 'to'; assume to is big enough */
-void copy(char to[], char from[]){
-  int i;
-  i = 0;
-  while ((to[i] = from[i]) != '\0')
-    ++i;
-}
+
