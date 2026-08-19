@@ -5,8 +5,14 @@ int any(char s1[], char s2[]);
 int main(){
   char prueba[] = "toronto";
   char test[] = "ron";
+  char test2[] = "abc";
+  char prueba2[] = "canada";
   int result = any(prueba, test);
+  int result2 = any(prueba2, test);
   printf("resultado: %d\n", result);
+  printf("resultado 2: %d\n", result2);
+  printf("resultado 3: %d\n", any(prueba, test2));
+  printf("resultado 4; %d\n", any(prueba2, test2));
   return 0;
 }
 
