@@ -1,0 +1,10 @@
+1. Initialize a 3x3 board
+2. While game not over:
+  a. Show the board
+  b. Ask for player input
+  c. If valid, mark move
+  d. Check for win or draw
+  e. Switch player
+3. Declare winner or tie
+
+

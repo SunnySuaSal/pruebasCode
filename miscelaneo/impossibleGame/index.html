@@ -1,0 +1,44 @@
+<!--
+    Autor: Jorge Alberto Suárez Saldaña
+    Matrícula: 355992
+    Fecha: 07/10/2025
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Fichas Deslizantes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Juego de Fichas Deslizantes</h1>
+        
+        <div class="game-info">
+            <div class="player-info">
+                <span>Jugador: <span id="player-name">-</span></span>
+            </div>
+            <div class="counters">
+                <div class="counter">
+                    <span>Tiempo: <span id="timer">00:00</span></span>
+                </div>
+                <div class="counter">
+                    <span>Movimientos: <span id="moves">0</span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-board" id="game-board">
+            <!-- Las fichas se generarán dinámicamente -->
+        </div>
+
+        <div class="controls">
+            <button id="new-game-btn">Nuevo Juego</button>
+            <button id="shuffle-btn">Mezclar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
