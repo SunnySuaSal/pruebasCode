@@ -41,7 +41,7 @@ void itoa2(int n, char s[]){
   i = 0;
 
   do {
-    s[i++] = -(n % 10) + '0';
+    s[i++] = (n < 0 ? -(n % 10) : n % 10) + '0';
   } while((n /= 10) != 0);
 
   if(sign < 0)
